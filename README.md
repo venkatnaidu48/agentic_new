@@ -4,8 +4,7 @@ An AI-powered chatbot that answers questions from ARAI Automotive Industry Stand
 
 ---
 
-## Architecture
-
+## Architecture for this project
 ```
                      ┌──────────────────────────────────────────┐
                      │          OrchestratorAgent               │
